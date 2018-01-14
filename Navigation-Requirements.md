@@ -1,6 +1,10 @@
+**Requirement Set Name: Navigation**
+
+**Description:**
+
 The Adorable Wolf web site will have simple and clearly understandable navigation. The goal is to make browsing through the page as intuitive as possible. Users should always be able to find their way back or forward.
 
-Requirements
+**Requirements**
 
 * The site will contain a global navigation bar with HOME, CONTENT, ABOUT and SEARCH LINKS
 * Content will contain drop down links for indexes for Poems, Authors, and Images
