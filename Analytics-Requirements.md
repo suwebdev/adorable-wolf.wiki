@@ -7,7 +7,7 @@ Track user sessions using Google Analytics.
 **Requirements**
 
 * Add Google Analytics script to the header.
-* Add unique id attributes to tracked elements of pages.
+* Add unique id attributes to tracked elements.
 * Setup analytics to track where visitors are coming from.
 * Track what poems visitors to the site click on.
 * Track how long visitors stay on the site.
