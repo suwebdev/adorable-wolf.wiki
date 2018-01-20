@@ -9,7 +9,7 @@
 
 ---
 
-**Story:** As a Developer, I want to track element, so that I can see what elements users are clicking on.
+**Story:** As a Developer, I want to track elements, so that I can see what elements users are clicking on.
 
 **Estimated Size: ??**
 
@@ -29,13 +29,15 @@
 
 ---
 
-**Story:** As a Developer, I want to be able to view in what poems are being clicked on, so that I can see what poems are popular.
+**Story:** As a Developer, I want to be able to view what poems are being clicked on, so that I can see what poems are popular.
 
 **Estimated Size: ??**
 
 **Acceptance Criteria:**
 
-* Gooogle Analytics displays the number of times poems are clicked on.
+* add unique id to poem
+* track event of poem link being selected
+* Gooogle Analytics displays the number of times a poem is selected.
 
 ---
 
