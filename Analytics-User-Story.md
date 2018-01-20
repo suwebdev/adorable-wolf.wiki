@@ -9,7 +9,7 @@
 
 ---
 
-**Story:** As a Developer, I want to track elements, so that I can see what elements users are clicking on.
+**Story:** As a Developer, I want to track page elements, so that I can see what users are clicking on.
 
 **Estimated Size: ??**
 
@@ -57,7 +57,7 @@
 
 **Acceptance Criteria:**
 
-* Setup events in Google Analytics.
+* Setup Events in Google Analytics.
 * Google Analytics displays what events users are triggering.
 
 ---
