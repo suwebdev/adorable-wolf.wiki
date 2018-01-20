@@ -9,7 +9,7 @@
 
 ---
 
-**Story:** As a Developer, I want to track element events, so that I can see what elements users are clicking on.
+**Story:** As a Developer, I want to track element, so that I can see what elements users are clicking on.
 
 **Estimated Size: ??**
 
