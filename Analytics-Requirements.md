@@ -2,7 +2,7 @@
 
 **Description:**
 
-Track user sessions using Google Analytics.
+Track visitors using Google Analytics.
 
 **Requirements**
 
