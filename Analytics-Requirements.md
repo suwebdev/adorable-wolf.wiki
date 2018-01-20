@@ -7,7 +7,7 @@ Track user sessions using Google Analytics.
 **Requirements**
 
 * Track each user.
-* Track page elements
+* Track page elements.
 * View traffic sources.
 * View what poems are being selected.
 * View the length of user sessions.
