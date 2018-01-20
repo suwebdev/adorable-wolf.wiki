@@ -35,8 +35,8 @@
 
 **Acceptance Criteria:**
 
-* add unique id to poem
-* track event of poem link being selected
+* Add unique id to poem
+* Track event of poem link being selected
 * Gooogle Analytics displays the number of times a poem is selected.
 
 ---
@@ -57,6 +57,7 @@
 
 **Acceptance Criteria:**
 
+* Setup events in Google Analytics.
 * Google Analytics displays what events users are triggering.
 
 ---
@@ -66,6 +67,7 @@
 
 **Acceptance Criteria:**
 
+* Setup goals in Google Analytics.
 * Google Analytics tracks if users are completing designated goals for the site.
 
   
