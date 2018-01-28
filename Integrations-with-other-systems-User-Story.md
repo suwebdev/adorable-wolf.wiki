@@ -1,4 +1,5 @@
-Story: As a user, I want to leave comments or solicit input from other users or the website administrator
+Story: 
+As a user, I want to leave comments or solicit input from other users or the website administrator
 Acceptance Criteria:
 * User on any device scrolls to the bottom of the poem and enters text into the “comments” field to leave a comment
 * Users can also add media rich comments
