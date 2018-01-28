@@ -1,6 +1,7 @@
 **Story:** As a user, I want my submitted poems presented to me easily, so that know what i've uploaded.
 
-**Estimated Size:** ?
+**Estimated Size:**
+lg (Laura)
 
 **Acceptance Criteria:**
 
@@ -10,7 +11,8 @@
 
 **Story:** As a user, I want a link to upload in my profile, so that i don't have to further navigate the site.
 
-**Estimated Size:** ?
+**Estimated Size:** 
+sm (Laura)
 
 **Acceptance Criteria:**
 
@@ -20,7 +22,8 @@
 
 **Story:** As a User, I want to be able to keep or see work of others, so that i can limit navigation.
 
-**Estimated Size:** ?
+**Estimated Size:** 
+md (Laura)
 
 **Acceptance Criteria:**
 
