@@ -2,7 +2,8 @@
 ### Story: 
 As a keyboard-only user, I want to be able to tab through all parts of the site, so that I can access all site content.
 
-### Estimated Size: md (Laura)
+### Estimated Size: 
+md (Laura)
 
 ### Acceptance Criteria:
 * Headings will be used correctly and in the proper sequence (h1, h2, h3) to show importance and organize the structure of pages. Use CSS to style headings if needed.
@@ -19,7 +20,8 @@ Users will be able to tab through all form sections, following the visual order,
 ### Story: 
 As a screen reader user, I want to be able to access all parts of the site, so that I can enjoy all site content.
 
-### Estimated Size: lg (Laura)
+### Estimated Size: 
+lg (Laura)
 
 ### Acceptance Criteria:
 * All page titles will clearly describe the content on the page.
@@ -38,7 +40,8 @@ As a screen reader user, I want to be able to access all parts of the site, so t
 ### Story: 
 As a user with color blindness, I want to be able to distinguish information on the site, so that I can successfully navigate all of the content.
 
-### Estimated Size: sm (Laura)
+### Estimated Size: 
+sm (Laura)
 
 ### Acceptance Criteria:
 * Colors will contrast to at least a 4:5:1 ratio. Use WebAIM contrast checker to confirm.
@@ -49,7 +52,8 @@ As a user with color blindness, I want to be able to distinguish information on 
 ### Story: 
 As a user with a hearing impairment, I want to **not** be dependent on sound, so that I can successfully experience all elements of the site.
 
-### Estimated Size: sm (Laura)
+### Estimated Size: 
+sm (Laura)
 
 ### Acceptance Criteria:
 * Audio will not play automatically.
