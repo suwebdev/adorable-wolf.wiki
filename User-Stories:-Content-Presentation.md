@@ -3,7 +3,7 @@
 
 **1. Story:** As a user, I want a professional website, so that I can enjoy the poetry.
 
-**Estimated Size:** ??
+**Estimated Size:** Small
 
 **Acceptance Criteria:**
 * The site used common source work or has permission to use the poetry. 
@@ -12,7 +12,7 @@
 
 **2. Story:** As a user, I want to use bootstrap, so that I have a solid framework to continue to easily add poems to the website.
 
-**Estimated Size:** ??
+**Estimated Size:** Large
 
 **Acceptance Criteria:**
 * Set up the Bootstrap framework from the beginning of the site.
@@ -32,7 +32,7 @@
 
 **4.Story:** As a user, I want to have the information check by another user, so that I can avoid having mistakes on the website.
 
-**Estimated Size:** ??
+**Estimated Size:** Large
 
 **Acceptance Criteria:**
 * Have the users edit and cross check information before the content is published.
