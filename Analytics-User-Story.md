@@ -1,6 +1,6 @@
 **Story:** As a Developer, I want to track each user, so that I can gather analytics.
 
-**Estimated Size: ??**
+**Estimated Size: Small**
 
 **Acceptance Criteria:**
 
@@ -11,7 +11,7 @@
 
 **Story:** As a Developer, I want to track page elements, so that I can see what users are clicking on.
 
-**Estimated Size: ??**
+**Estimated Size: Large**
 
 **Acceptance Criteria:**
 
@@ -21,7 +21,7 @@
 
 **Story:** As a Developer, I want to be able to view traffic sources, so that I can see locations that traffic is coming from.
 
-**Estimated Size: ??**
+**Estimated Size: Small**
 
 **Acceptance Criteria:**
 
@@ -31,7 +31,7 @@
 
 **Story:** As a Developer, I want to be able to view what poems are being clicked on, so that I can see what poems are popular.
 
-**Estimated Size: ??**
+**Estimated Size: Medium**
 
 **Acceptance Criteria:**
 
@@ -43,7 +43,7 @@
 
 **Story:** As a Developer, I want to be able to view the length of sessions for users, so that I can see how long users are visiting the site.
 
-**Estimated Size: ??**
+**Estimated Size: Small**
 
 **Acceptance Criteria:**
 
@@ -53,7 +53,7 @@
 
 **Story:** As a Developer, I want to be able to view events, so that I can see what events users are triggering.
 
-**Estimated Size: ??**
+**Estimated Size: Large**
 
 **Acceptance Criteria:**
 
@@ -63,7 +63,7 @@
 ---
 **Story:** As a Developer, I want to be able to track goals, so that I can see if users are using the site as intended.
 
-**Estimated Size: ??**
+**Estimated Size: Large**
 
 **Acceptance Criteria:**
 
