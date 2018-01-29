@@ -52,7 +52,7 @@ sm (Laura)
 ### Story: 
 As a user with a hearing impairment, I want to **not** be dependent on sound, so that I can successfully experience all elements of the site.
 
-### Estimated Size: ??
+### Estimated Size: Medium
 
 ### Acceptance Criteria:
 * Audio will not play automatically.
