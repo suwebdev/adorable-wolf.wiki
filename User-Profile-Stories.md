@@ -1,7 +1,7 @@
 **Story:** As a user, I want my submitted poems presented to me easily, so that know what i've uploaded.
 
 **Estimated Size:**
-lg (Laura)
+lg (Laura) md (Em)
 
 **Acceptance Criteria:**
 
@@ -23,7 +23,7 @@ sm (Laura)
 **Story:** As a User, I want to be able to keep or see work of others, so that i can limit navigation.
 
 **Estimated Size:** 
-md (Laura)
+md (Laura) md (Em)
 
 **Acceptance Criteria:**
 
@@ -33,7 +33,7 @@ md (Laura)
 
 **Story:** As a Developer, I want make the account process easy and low pressure, so that the bounce rate stays low.
 
-**Estimated Size:** large
+**Estimated Size:** large (lg Em)
 
 **Acceptance Criteria:**
 
