@@ -21,7 +21,7 @@
 
 **3.Story:** As a user, I want to have one voice, so that I can enjoy the website without confusion as who or where the information is coming from on the site.
 
-**Estimated Size:** ??
+**Estimated Size:** Medium
 
 **Acceptance Criteria:**
 * Have the users edit and cross check information before the content is published.
