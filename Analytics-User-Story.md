@@ -1,6 +1,6 @@
 **Story:** As a Developer, I want to track each user, so that I can gather analytics.
 
-**Estimated Size: Small**
+**Estimated Size: Small**  sm (Jamie)
 
 **Acceptance Criteria:**
 
@@ -11,7 +11,7 @@
 
 **Story:** As a Developer, I want to track page elements, so that I can see what users are clicking on.
 
-**Estimated Size: Large**
+**Estimated Size: Large** lg (Jamie)
 
 **Acceptance Criteria:**
 
@@ -21,7 +21,7 @@
 
 **Story:** As a Developer, I want to be able to view traffic sources, so that I can see locations that traffic is coming from.
 
-**Estimated Size: Small**
+**Estimated Size: Small**  md (Jamie)
 
 **Acceptance Criteria:**
 
@@ -31,7 +31,7 @@
 
 **Story:** As a Developer, I want to be able to view what poems are being clicked on, so that I can see what poems are popular.
 
-**Estimated Size: Medium**
+**Estimated Size: Medium**. Md (Jamie)
 
 **Acceptance Criteria:**
 
