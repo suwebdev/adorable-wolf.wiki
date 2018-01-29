@@ -33,7 +33,7 @@ md (Laura)
 
 **Story:** As a Developer, I want make the account process easy and low pressure, so that the bounce rate stays low.
 
-**Estimated Size:** ?
+**Estimated Size:** large
 
 **Acceptance Criteria:**
 
