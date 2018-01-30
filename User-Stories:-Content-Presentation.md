@@ -32,7 +32,7 @@
 
 **4.Story:** As a user, I want to have the information check by another user, so that I can avoid having mistakes on the website.
 
-**Estimated Size:** Large (lg Em)
+**Estimated Size:** lg (William) (lg Em)
 
 **Acceptance Criteria:**
 * Have the users edit and cross check information before the content is published.
