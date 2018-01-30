@@ -53,7 +53,7 @@ sm (Laura) sm (Em) sm (GC)
 As a user with a hearing impairment, I want to **not** be dependent on sound, so that I can successfully experience all elements of the site.
 
 ### Estimated Size: 
-Medium (md Em) md (GC)
+md (William) (md Em) md (GC)
 
 ### Acceptance Criteria:
 * Audio will not play automatically.
