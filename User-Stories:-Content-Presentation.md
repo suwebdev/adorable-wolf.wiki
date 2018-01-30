@@ -12,7 +12,7 @@
 
 **2. Story:** As a user, I want to use bootstrap, so that I have a solid framework to continue to easily add poems to the website.
 
-**Estimated Size:** Small (sm Em)
+**Estimated Size:** sm (William) (sm Em)
 
 **Acceptance Criteria:**
 * Set up the Bootstrap framework from the beginning of the site.
