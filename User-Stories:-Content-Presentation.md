@@ -3,7 +3,7 @@
 
 **1. Story:** As a user, I want a professional website, so that I can enjoy the poetry.
 
-**Estimated Size:** Small (md Em)
+**Estimated Size:** sm (William) (md Em)
 
 **Acceptance Criteria:**
 * The site used common source work or has permission to use the poetry. 
